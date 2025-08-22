@@ -5,7 +5,7 @@ import { FaSearch } from "react-icons/fa";
 import {ImSearch} from "react-icons/im";
 
 const Header = () => {
-  
+  //Changes 
   return (
     <nav className="header">
       <img src={logo} alt="logo" />
